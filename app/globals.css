@@ -1,0 +1,5 @@
+@import "tailwindcss";
+/* Ukrywa ikonkę deweloperską Next.js (literka N) */
+[data-nextjs-toast] {
+  display: none !important;
+}
